@@ -3,7 +3,7 @@ import { useState } from "react";
 const emptyForm = { name: "", email: "", course: "" };
 
 function StudentForm({ initial, onSave, onCancel }) {
-  //this is the code student to fill form//
+//this is the code student to fill form
   const [form, setForm] = useState(
     initial
       ? { name: initial.name, email: initial.email, course: initial.course }
